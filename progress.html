@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <title>全館消費累積</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="black-bg">
+  <div class="progress-wrap">
+    <h1 class="title">全館消費累積</h1>
+    <div class="meter">
+      <div id="meter-fill" class="meter-fill"></div>
+    </div>
+    <div id="percent" class="percent">0%</div>
+  </div>
+  <script src="script.js"></script>
+  <script>
+    // 定時檢查 localStorage，以即時更新進度
+    document.addEventListener('DOMContentLoaded', () => {
+      renderProgress();
+      setInterval(renderProgress, 500); // 每 0.5s 更新一次
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+\
+/* 全域 */
+* { box-sizing: border-box; }
+body { margin:0; font-family: "Helvetica Neue", Arial, sans-serif; background: #000; color: #fff; }
+a { color: #fff; text-decoration: none; }
+
+.black-bg { min-height:100vh; display:flex; align-items:center; justify-content:center; }
+
+.center-card { text-align:center; padding:30px; border-radius:8px; max-width:900px; margin:20px; }
+
+h1 { margin:0 0 18px 0; font-weight:600; color:#fff; }
+
+.btn-row, .control-row { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:12px; }
+.btn { background:#1f7a1f; padding:12px 22px; border-radius:6px; display:inline-block; }
+.btn:hover { background:#2b9b2b; }
+
+.ctrl-btn { background:#222; color:#fff; border:1px solid #444; padding:10px 16px; border-radius:6px; cursor:pointer; font-size:16px; }
+.ctrl-btn:hover { background:#333; }
+
+.current { margin-top:12px; font-size:18px; color:#ddd; }
+
+.muted { color:#999; margin-top:8px; font-size:14px; }
+
+/* 進度條樣式 - 參考使用者提供圖片，黑底、綠色進度 */
+.progress-wrap { text-align:center; width:100%; max-width:900px; margin:auto; padding:20px; }
+.title { color:#fff; margin-bottom:20px; font-size:28px; }
+
+.meter {
+  width: 80%;
+  height: 28px;
+  background: linear-gradient(90deg, #111 0%, #222 100%);
+  border-radius: 20px;
+  margin: 0 auto;
+  box-shadow: inset 0 0 6px rgba(0,0,0,0.7);
+  overflow: hidden;
+  border: 1px solid #333;
+}
+
+.meter-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #4CAF50, #9be89b);
+  transition: width 0.4s ease;
+}
+
+/* 百分比數字 */
+.percent { margin-top:14px; font-weight:700; font-size:34px; color:#bfffbf; }
